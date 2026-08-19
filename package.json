@@ -1,0 +1,24 @@
+{
+  "name": "eventbase",
+  "version": "1.0.0",
+  "description": "EventBase - Mission 9 Ch7 companion codebase. Advanced Backend Project 1: combines Ch1-3 (auth, versioning, pagination/filtering/sorting) into one build-along project, plus RSVP and date-range filter as this chapter's new pieces.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/validation_check.js && node test/db_check.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.112.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.2",
+    "pg": "^8.23.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.5"
+  }
+}
